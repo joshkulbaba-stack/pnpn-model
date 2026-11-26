@@ -8,46 +8,76 @@ import {
 // ── REAL DATA — Power_Nickel_All_Data.xlsx (updated 2026-06-17) ──────────
 const RAW = {"lion":{"stats":{"total_holes":100,"assay_rows":10082,"sig_rows":487,"avg_cueq_sig":7.22,"max_cueq":75.102,"avg_cu":4.19,"avg_au":1.171,"avg_pd":7.067,"avg_ag":30.593},"holes":[{"hole":"PML-25-012A","length":5.8,"grade":20.69,"maxGrade":56.739,"year":2025},{"hole":"PML-25-001","length":0.8,"grade":17.16,"maxGrade":17.16,"year":2025},{"hole":"PN-24-047","length":12,"grade":14.239,"maxGrade":31.336,"year":2024},{"hole":"PML-25-023","length":4.2,"grade":14.109,"maxGrade":32.431,"year":2025},{"hole":"PML-26-049","length":14.3,"grade":14.076,"maxGrade":30.376,"year":2026},{"hole":"PN-24-059","length":5.7,"grade":13.385,"maxGrade":19.726,"year":2024},{"hole":"PML-25-002","length":1.1,"grade":13.295,"maxGrade":27.809,"year":2025},{"hole":"PN-24-068","length":0.5,"grade":12.544,"maxGrade":12.544,"year":2024},{"hole":"PN-24-051","length":7.5,"grade":12.272,"maxGrade":75.102,"year":2024},{"hole":"PML-25-025A","length":5.3,"grade":11.573,"maxGrade":42.686,"year":2025},{"hole":"PML-25-031","length":4.7,"grade":11.442,"maxGrade":23.707,"year":2025},{"hole":"PN-24-055","length":12.9,"grade":10.968,"maxGrade":31.538,"year":2024},{"hole":"PN-24-053","length":9.3,"grade":10.784,"maxGrade":35.876,"year":2024},{"hole":"PN-24-071","length":13.7,"grade":10.322,"maxGrade":23.065,"year":2024},{"hole":"PN-25-096","length":5.3,"grade":10.299,"maxGrade":32.185,"year":2025},{"hole":"PML-25-029B","length":6.4,"grade":9.87,"maxGrade":20.527,"year":2025},{"hole":"PN-24-044","length":7,"grade":9.794,"maxGrade":31.32,"year":2024},{"hole":"PML-25-022","length":10.3,"grade":9.471,"maxGrade":24.026,"year":2025},{"hole":"PN-23-031A","length":7,"grade":8.735,"maxGrade":47.971,"year":2023},{"hole":"PML-25-015","length":12.3,"grade":8.62,"maxGrade":29.122,"year":2025},{"hole":"PN-24-070","length":24.4,"grade":8.152,"maxGrade":24.672,"year":2024},{"hole":"PN-24-067","length":3.3,"grade":7.917,"maxGrade":17.846,"year":2024},{"hole":"PN-24-063","length":4,"grade":7.496,"maxGrade":14.876,"year":2024},{"hole":"PN-24-095A","length":8.1,"grade":7.483,"maxGrade":22.765,"year":null},{"hole":"PML-25-005","length":5.2,"grade":7.478,"maxGrade":20.161,"year":2025},{"hole":"PN-24-054","length":4.5,"grade":7.228,"maxGrade":25.053,"year":2024},{"hole":"PN-25-100","length":3.9,"grade":7.044,"maxGrade":13.794,"year":2025},{"hole":"PN-24-086","length":4.6,"grade":6.815,"maxGrade":41.71,"year":2024},{"hole":"PN-24-057","length":3.8,"grade":6.488,"maxGrade":16.875,"year":2024},{"hole":"PN-24-079","length":12.9,"grade":6.375,"maxGrade":26.728,"year":2024},{"hole":"PML-25-045","length":11.5,"grade":6.276,"maxGrade":27.818,"year":2025},{"hole":"PN-24-074","length":2.5,"grade":5.932,"maxGrade":12.678,"year":2024},{"hole":"PML-25-008","length":1,"grade":5.777,"maxGrade":5.777,"year":2025},{"hole":"PN-24-048","length":12.2,"grade":5.456,"maxGrade":34.381,"year":2024},{"hole":"PN-24-073","length":5.1,"grade":5.405,"maxGrade":6.864,"year":2024},{"hole":"PML-25-043","length":7,"grade":5.315,"maxGrade":24.345,"year":2025},{"hole":"PML-25-020","length":20.9,"grade":5.249,"maxGrade":17.58,"year":2025},{"hole":"PN-24-066","length":5,"grade":5.079,"maxGrade":11.426,"year":2024},{"hole":"PN-24-072","length":16.6,"grade":5.004,"maxGrade":21.186,"year":2024},{"hole":"PML-25-013","length":2,"grade":4.781,"maxGrade":8.491,"year":2025},{"hole":"PML-25-046","length":11.9,"grade":4.726,"maxGrade":16.876,"year":2025},{"hole":"PML-25-047","length":6.7,"grade":4.65,"maxGrade":24.73,"year":2025},{"hole":"PN-24-060","length":7,"grade":4.567,"maxGrade":14.44,"year":2024},{"hole":"PN-24-087","length":2,"grade":4.344,"maxGrade":7.618,"year":2024},{"hole":"PML-25-039","length":1.7,"grade":4.262,"maxGrade":4.851,"year":2025},{"hole":"PN-24-078","length":12.8,"grade":4.126,"maxGrade":16.024,"year":2024},{"hole":"PN-24-056","length":2.5,"grade":4.122,"maxGrade":7.654,"year":2024},{"hole":"PN-25-097","length":5.7,"grade":4.1,"maxGrade":11.058,"year":2025},{"hole":"PN-24-075","length":6.8,"grade":3.967,"maxGrade":9.005,"year":2024},{"hole":"PN-24-069","length":15,"grade":3.899,"maxGrade":14.194,"year":2024}],"byYear":[{"YEAR":2022,"holes":2,"maxGrade":1.174,"totalM":121.1,"avgGrade":0.072},{"YEAR":2023,"holes":6,"maxGrade":47.971,"totalM":345.19,"avgGrade":0.232},{"YEAR":2024,"holes":48,"maxGrade":75.102,"totalM":4026.84,"avgGrade":0.491},{"YEAR":2025,"holes":42,"maxGrade":56.739,"totalM":6758.7,"avgGrade":0.204},{"YEAR":2026,"holes":1,"maxGrade":30.376,"totalM":159.51,"avgGrade":1.291}],"hist":[{"bin":"0–0.5%","count":9355},{"bin":"0.5–1%","count":240},{"bin":"1–2%","count":139},{"bin":"2–3%","count":59},{"bin":"3–5%","count":96},{"bin":"5–8%","count":57},{"bin":"8–12%","count":39},{"bin":"12–20%","count":50},{"bin":"20–40%","count":42}],"metalContrib":{"Cu":51.45,"Au":13.58,"Ag":3.13,"Pd":23.23,"Pt":8.62}},"nisk":{"stats":{"total_holes":88,"assay_rows":4635,"sig_rows":668,"avg_nieq_sig":2.085,"max_nieq":8.33,"avg_ni":1.201,"avg_cu":0.711,"avg_pd":1.383,"avg_co":0.081},"holes":[{"hole":"PN-23-022","length":0.5,"grade":5.396,"maxGrade":5.396,"year":2023},{"hole":"TF-71-10","length":4,"grade":4.297,"maxGrade":8.33,"year":2010},{"hole":"PMN-25-004","length":1,"grade":3.893,"maxGrade":3.893,"year":2025},{"hole":"PN-22-008","length":1.3,"grade":3.151,"maxGrade":3.963,"year":2022},{"hole":"PN-22-012","length":8.8,"grade":3.083,"maxGrade":5.731,"year":2022},{"hole":"TF-31-07","length":0.5,"grade":3.08,"maxGrade":3.08,"year":2007},{"hole":"TF-56-08","length":8.5,"grade":2.965,"maxGrade":4.301,"year":2008},{"hole":"PN-23-027","length":1.6,"grade":2.836,"maxGrade":2.936,"year":2023},{"hole":"PN-23-042","length":2,"grade":2.786,"maxGrade":2.787,"year":2023},{"hole":"TF-47-07","length":7,"grade":2.708,"maxGrade":3.774,"year":2007},{"hole":"TF-26-07","length":1,"grade":2.496,"maxGrade":3.201,"year":2007},{"hole":"PN-22-014","length":3.5,"grade":2.489,"maxGrade":3.116,"year":2022},{"hole":"PN-23-028","length":7.8,"grade":2.474,"maxGrade":3.088,"year":2023},{"hole":"PN-23-036","length":8.8,"grade":2.453,"maxGrade":5.517,"year":2023},{"hole":"TF-60-08","length":3.5,"grade":2.451,"maxGrade":3.274,"year":2008},{"hole":"PN-21-006","length":4.2,"grade":2.358,"maxGrade":3.362,"year":2021},{"hole":"TF-05-07","length":17.5,"grade":2.343,"maxGrade":3.336,"year":2007},{"hole":"PN-22-009","length":29.4,"grade":2.321,"maxGrade":7.405,"year":2022},{"hole":"TF-33-07","length":6,"grade":2.315,"maxGrade":5.407,"year":2007},{"hole":"PN-21-005","length":8.9,"grade":2.302,"maxGrade":2.84,"year":2021},{"hole":"TF-66-08","length":1.5,"grade":2.291,"maxGrade":4.258,"year":2008},{"hole":"PN-23-035","length":9.9,"grade":2.254,"maxGrade":3.229,"year":2023},{"hole":"PN-22-010","length":3.2,"grade":2.222,"maxGrade":3.457,"year":2022},{"hole":"TF-25-07","length":16.5,"grade":2.215,"maxGrade":3.449,"year":2007},{"hole":"TF-46-07","length":9.5,"grade":2.199,"maxGrade":3.16,"year":2007}],"byYear":[{"YEAR":2007,"holes":42,"maxGrade":5.407,"totalM":592.5,"avgGrade":0.741},{"YEAR":2008,"holes":18,"maxGrade":6.311,"totalM":264.4,"avgGrade":0.687},{"YEAR":2010,"holes":2,"maxGrade":8.33,"totalM":104.6,"avgGrade":0.347},{"YEAR":2011,"holes":11,"maxGrade":1.353,"totalM":365.9,"avgGrade":0.132},{"YEAR":2021,"holes":7,"maxGrade":3.789,"totalM":324.7,"avgGrade":0.564},{"YEAR":2022,"holes":11,"maxGrade":7.405,"totalM":1222.13,"avgGrade":0.28},{"YEAR":2023,"holes":15,"maxGrade":5.517,"totalM":781.34,"avgGrade":0.324},{"YEAR":2024,"holes":4,"maxGrade":1.744,"totalM":71.97,"avgGrade":0.099},{"YEAR":2025,"holes":9,"maxGrade":3.893,"totalM":710.25,"avgGrade":0.123}]}};
 
-// ── ANALYST GUIDANCE + COMPUTED MATRIX ────────────────────────────────────
-// Metal grade ratios derived from actual drill data (sig samples)
-// avg CuEq 8.282% → Cu 4.082%, Au 1.075g/t, Pd 6.721g/t, Ag 30.5g/t
-const AVG_CUEQ = 8.314;
-// Pt ratio derived from SGS met study: 2.90 g/t Pt at 5.37 g/t Pd composite → Pt/Pd = 0.540
-const GRADE_RATIO = { cu: 4.028/AVG_CUEQ, au: 1.062/AVG_CUEQ, pd: 6.631/AVG_CUEQ, ag: 30.176/AVG_CUEQ, pt: 2.348/AVG_CUEQ };
-// Lion: SGS LCT Jan 2026 testwork results
-const REC_LION = { cu:0.989, au:0.850, pd:0.939, ag:0.889, pt:0.968, ni:0.771, co:0.79 };
-// Nisk: no met testwork yet — conservative generic estimates
-const REC_NISK = { cu:0.85,  au:0.80,  pd:0.67,  ag:0.75,  pt:0.67,  ni:0.70,  co:0.79 };
+// ── MRE-BASED INPUTS (SGS NI 43-101 Technical Report, effective Jun 19 2026, filed Oct 23 2026) ──
+// Lion MRE domains: OP cut-off 0.35% CuEq, UG cut-off 0.90% CuEq
+const MRE_LION = [
+  { dom:"Open Pit",    cls:"Indicated", t:2.782, ni:0.08, cu:1.47, co:0.004, pt:0.84, pd:2.35, au:0.42, ag:11.65, cueq:3.45 },
+  { dom:"Open Pit",    cls:"Inferred",  t:0.100, ni:0.07, cu:1.09, co:0.004, pt:0.43, pd:1.31, au:0.31, ag:9.63,  cueq:2.36 },
+  { dom:"Underground", cls:"Indicated", t:1.363, ni:0.13, cu:2.10, co:0.007, pt:0.87, pd:3.15, au:0.62, ag:13.35, cueq:4.71 },
+  { dom:"Underground", cls:"Inferred",  t:0.501, ni:0.14, cu:1.99, co:0.007, pt:0.62, pd:3.17, au:0.43, ag:13.04, cueq:4.34 },
+];
+// Nisk Main MRE domains: OP cut-off 0.30% NiEq, UG cut-off 0.80% NiEq
+const MRE_NISK = [
+  { dom:"Open Pit",    cls:"Indicated", t:0.607, ni:0.60, cu:0.35, co:0.039, pt:0.08, pd:0.49, au:0.03, ag:2.19, nieq:1.01, cueq:1.68 },
+  { dom:"Open Pit",    cls:"Inferred",  t:0.210, ni:0.54, cu:0.22, co:0.035, pt:0.07, pd:0.48, au:0.03, ag:2.04, nieq:0.86, cueq:1.44 },
+  { dom:"Underground", cls:"Indicated", t:2.096, ni:0.96, cu:0.53, co:0.061, pt:0.21, pd:0.91, au:0.04, ag:2.00, nieq:1.65, cueq:2.75 },
+  { dom:"Underground", cls:"Inferred",  t:1.806, ni:0.98, cu:0.57, co:0.063, pt:0.26, pd:1.05, au:0.03, ag:1.57, nieq:1.73, cueq:2.89 },
+];
+const wavg = (rows,k) => rows.reduce((a,r)=>a+r.t*r[k],0) / rows.reduce((a,r)=>a+r.t,0);
+const LION_MT   = MRE_LION.reduce((a,r)=>a+r.t,0);           // ~4.75 Mt Ind+Inf
+const NISK_MT   = MRE_NISK.reduce((a,r)=>a+r.t,0);           // ~4.72 Mt Ind+Inf
+const LION_CUEQ = wavg(MRE_LION,"cueq");                     // ~3.88% blended
+const LION_G    = { cu:wavg(MRE_LION,"cu"), au:wavg(MRE_LION,"au"), pd:wavg(MRE_LION,"pd"), ag:wavg(MRE_LION,"ag"), pt:wavg(MRE_LION,"pt"), ni:wavg(MRE_LION,"ni") };
+const NISK_G    = { ni:wavg(MRE_NISK,"ni"), cu:wavg(MRE_NISK,"cu"), co:wavg(MRE_NISK,"co"), pt:wavg(MRE_NISK,"pt"), pd:wavg(MRE_NISK,"pd") };
+const LION_OP_SHARE = MRE_LION.filter(r=>r.dom==="Open Pit").reduce((a,r)=>a+r.t,0)/LION_MT;
+const NISK_OP_SHARE = MRE_NISK.filter(r=>r.dom==="Open Pit").reduce((a,r)=>a+r.t,0)/NISK_MT;
+// Metal mix held at MRE blended ratios; scenarios scale CuEq up/down
+const AVG_CUEQ = LION_CUEQ;
+const GRADE_RATIO = { cu:LION_G.cu/AVG_CUEQ, au:LION_G.au/AVG_CUEQ, pd:LION_G.pd/AVG_CUEQ, ag:LION_G.ag/AVG_CUEQ, pt:LION_G.pt/AVG_CUEQ, ni:LION_G.ni/AVG_CUEQ };
+// Recoveries used in the MRE (Lion = avg of SGS LCT-01 & LCT-03; Nisk = report values, Au/Ag not credited)
+const REC_LION = { cu:0.985, au:0.84, pd:0.92, ag:0.82, pt:0.90, ni:0.63, co:0.70 };
+const REC_NISK = { cu:0.44,  au:0.00, pd:0.67, ag:0.00, pt:0.27, ni:0.70, co:0.79 };
 const PAY  = { cu:0.90, au:0.95, pd:0.78, ag:0.80, pt:0.78, ni:0.73, co:0.27 };
 const LB=2204.62, OZ=31.1035; // g per troy oz (correct for g/t → oz/t conversion)
-const SHARES_M = 237.195816; // fully diluted shares (237,195,816)
+const SHARES_M = 237.195816; // legacy reference
 
-const DEF_P = { cu:4.50, au:3200, pd:1000, ag:30, pt:1000, ni:7.00, co:12.00 };
+// MRE price deck (USD)
+const DEF_P = { cu:4.80, au:3600, pd:1200, ag:38, pt:1400, ni:8.00, co:15.00 };
 const TAX_RATE = 0.375; // ~37.5% effective: 26.5% fed+prov corporate + ~16% Quebec mining duties, partially offset by deductions
 
+// Operating costs built from MRE cut-off inputs: OP mining $2.80/t moved, UG mining $70/t,
+// processing+TC/RC+transport $30/t, G&A $4/t OP, $8.50/t UG. Strip ratio is a model assumption (no PEA yet).
+const STRIP_RATIO = 8;
+const OP_COST_T = 2.80*(1+STRIP_RATIO) + 30 + 4.0;   // ~$59/t ore
+const UG_COST_T = 70 + 30 + 8.5;                     // ~$108.50/t ore
+const LION_OPEX = Math.round(LION_OP_SHARE*OP_COST_T + (1-LION_OP_SHARE)*UG_COST_T); // ~$79/t
+const NISK_OPEX = Math.round(NISK_OP_SHARE*OP_COST_T + (1-NISK_OP_SHARE)*UG_COST_T); // ~$100/t
+// Capex is a model assumption until the PEA (Q2 2027): mill + OP pre-strip + UG development + site infra
+const LION_CAPEX_BASE = 300, LION_CAPEX_PER_MT = 15;
+const lionCapex = mt => LION_CAPEX_BASE + (mt - LION_MT) * LION_CAPEX_PER_MT;
+const NISK_CAPEX = 150; // incremental (shared mill/infra)
+
 function lionRevT(cueq, p) {
-  const cu  = cueq * GRADE_RATIO.cu;
-  const au  = cueq * GRADE_RATIO.au;
-  const pd  = cueq * GRADE_RATIO.pd;
-  const ag  = cueq * GRADE_RATIO.ag;
-  const pt  = cueq * GRADE_RATIO.pt;
+  const g = k => cueq * GRADE_RATIO[k];
   return (
-    cu/100*LB*p.cu*REC_LION.cu*PAY.cu +
-    au/OZ*p.au*REC_LION.au*PAY.au +
-    pd/OZ*p.pd*REC_LION.pd*PAY.pd +
-    ag/OZ*p.ag*REC_LION.ag*PAY.ag +
-    pt/OZ*p.pt*REC_LION.pt*PAY.pt
+    g("cu")/100*LB*p.cu*REC_LION.cu*PAY.cu +
+    g("au")/OZ*p.au*REC_LION.au*PAY.au +
+    g("pd")/OZ*p.pd*REC_LION.pd*PAY.pd +
+    g("ag")/OZ*p.ag*REC_LION.ag*PAY.ag +
+    g("pt")/OZ*p.pt*REC_LION.pt*PAY.pt +
+    g("ni")/100*LB*p.ni*REC_LION.ni*PAY.ni
   );
 }
 function niskRevT(p) {
   return (
-    0.764/100*LB*p.ni*REC_NISK.ni*PAY.ni +
-    0.394/100*LB*p.cu*REC_NISK.cu*PAY.cu +
-    0.048/100*LB*p.co*REC_NISK.co*PAY.co +
-    0.705/OZ*p.pd*REC_NISK.pd*PAY.pd
+    NISK_G.ni/100*LB*p.ni*REC_NISK.ni*PAY.ni +
+    NISK_G.cu/100*LB*p.cu*REC_NISK.cu*PAY.cu +
+    NISK_G.co/100*LB*p.co*REC_NISK.co*PAY.co +
+    NISK_G.pt/OZ*p.pt*REC_NISK.pt*PAY.pt +
+    NISK_G.pd/OZ*p.pd*REC_NISK.pd*PAY.pd
   );
 }
-function calcNPV(revT, opex, tonnes, capexM, rate=0.08, life=15) {
+function calcNPV(revT, opex, tonnes, capexM, rate=0.08, life=10) {
   const ann = tonnes/life*(revT-opex)/1e6;
   let v = -capexM;
   for(let y=1;y<=life;y++) v += ann/Math.pow(1+rate,y);
@@ -55,16 +85,16 @@ function calcNPV(revT, opex, tonnes, capexM, rate=0.08, life=15) {
 }
 
 // Pre-build the full matrix
-const MT_VALS   = [10, 11, 12, 13, 14];
-const CUEQ_VALS = [4.25, 4.75, 5.5, 6.0, 7.0];
+const MT_VALS   = [4.75, 6, 8, 10, 12];   // MRE today → resource growth cases
+const CUEQ_VALS = [3.25, 3.5, 3.88, 4.25, 4.75];
 
 // NPV matrix at default prices
-function buildMatrix(p, niskAddon, rate=0.08, life=15) {
+function buildMatrix(p, niskAddon, rate=0.08, life=10) {
   return MT_VALS.map(mt => {
     const row = { mt };
     CUEQ_VALS.forEach(cueq => {
-      const capex = 400 + (mt - 10) * 20;
-      const lNPV = calcNPV(lionRevT(cueq, p), 28, mt*1e6, capex, rate, life);
+      const capex = lionCapex(mt);
+      const lNPV = calcNPV(lionRevT(cueq, p), LION_OPEX, mt*1e6, capex, rate, life);
       row[cueq]        = +(lNPV + niskAddon).toFixed(0);
       row[`${cueq}_l`] = +lNPV.toFixed(0);
       row[`${cueq}_n`] = +niskAddon.toFixed(0);
@@ -73,12 +103,12 @@ function buildMatrix(p, niskAddon, rate=0.08, life=15) {
   });
 }
 
-// Cu price sensitivity at 12Mt / 5.5%
-function buildCuSens(p, niskAddon, rate=0.08, life=15, shares=306, fx=0.73) {
-  return [3.00,3.50,4.00,4.50,5.00,5.50,6.00,6.56].map(cu => {
+// Cu price sensitivity at MRE tonnes / grade
+function buildCuSens(p, niskAddon, rate=0.08, life=10, shares=306, fx=0.73) {
+  return [3.00,3.50,4.00,4.50,4.80,5.50,6.00,6.56].map(cu => {
     const pp = {...p, cu};
-    const lRev = lionRevT(5.5, pp);
-    const n = calcNPV(lRev, 28, 12e6, 440, rate, life) + niskAddon;
+    const lRev = lionRevT(LION_CUEQ, pp);
+    const n = calcNPV(lRev, LION_OPEX, LION_MT*1e6, lionCapex(LION_MT), rate, life) + niskAddon;
     const perSh = n/shares/fx;
     return { cu: `$${cu.toFixed(2)}`, npv: +n.toFixed(0), perSh: +perSh.toFixed(2) };
   });
@@ -87,21 +117,30 @@ function buildCuSens(p, niskAddon, rate=0.08, life=15, shares=306, fx=0.73) {
 
 // Catalyst timeline data
 const CATALYSTS = [
-  { date:"Q3 2026", event:"Inaugural Lion Zone MRE", status:"upcoming", color:"#ff6f00",
-    detail:"First formal resource estimate. Key de-risking event. Consensus 10–14Mt @ 4.25–7% CuEq.",
-    rerating:"Multiple expansion likely. Junior miners typically re-rate 20–40% on maiden MRE." },
-  { date:"Q4 2026", event:"Nisk Deposit PEA", status:"upcoming", color:"#4fc3f7",
-    detail:"Preliminary Economic Assessment for Nisk. First economics on the Ni-Cu-Pd deposit.",
-    rerating:"Adds formal valuation anchor for Nisk. Could unlock institutional interest." },
-  { date:"Q1 2027", event:"Lion Zone PEA", status:"upcoming", color:"#e85d00",
-    detail:"PEA on Lion Zone following MRE. Will include mine plan, capex, opex, IRR.",
-    rerating:"Major catalyst. Historical: junior Cu/Pd projects re-rate 30–60% on PEA." },
-  { date:"2027", event:"Nasdaq/NYSE Uplisting", status:"speculative", color:"#9c27b0",
-    detail:"Move from TSXV to senior exchange increases institutional accessibility and liquidity.",
-    rerating:"Liquidity premium. US-listed peers trade at 15–25% higher multiples on average." },
+  { date:"Sep 8 2026", event:"Maiden Lion + Nisk Main MRE", status:"complete", color:"#607d8b",
+    detail:"Lion 4.15 Mt Ind @ 3.86% CuEq + 0.60 Mt Inf @ 4.01%. Nisk Main 2.70 Mt Ind + 2.02 Mt Inf. Below the 10–14 Mt pre-MRE analyst range.",
+    rerating:"Landed light vs expectations. Resource is Indicated-heavy, so it can feed a PEA right away." },
+  { date:"Oct 23 2026", event:"NI 43-101 Technical Report filed", status:"complete", color:"#607d8b",
+    detail:"SGS report: Lion met delivers a 25% Cu concentrate at 98–99% Cu recovery. Recommends a ~$35M three-phase program.",
+    rerating:"Phases II–III (~$29M) are 'subject to financing'." },
+  { date:"Oct 30 2026", event:"Short form prospectus eligibility notice", status:"complete", color:"#607d8b",
+    detail:"NI 44-101 notice filed with BCSC/ASC. No commitment to raise, but enables bought deals and larger marketed offerings.",
+    rerating:"Signals a financing is likely. Expect dilution, probably at a discount, possibly with warrants." },
+  { date:"Q4 2026 – Q1 2027", event:"Financing (prospectus / bought deal)", status:"upcoming", color:"#ff6f00",
+    detail:"Would fund Phase II extension drilling (30,000 m, ~$18.9M) and Phase III regional work (~$10.4M).",
+    rerating:"Usually a short-term overhang. An institution-led book would be a positive signal." },
+  { date:"Q2 2027", event:"Lion + Nisk Main PEA (incl. updated MRE)", status:"upcoming", color:"#e85d00",
+    detail:"Started Nov 2026, ~$5.7M. First real capex, opex, IRR and NPV. Replaces this model's capex/strip assumptions.",
+    rerating:"Major catalyst. Junior Cu/PGM projects often re-rate 30–60% on a solid PEA." },
+  { date:"2027", event:"Phase II drilling → updated MRE", status:"upcoming", color:"#4fc3f7",
+    detail:"20,000 m Lion depth extension + 10,000 m Nisk Main strike/depth with BHEM. Lion is open at depth.",
+    rerating:"Tonnage growth is the main gap for a takeout. This is the lever." },
+  { date:"2027", event:"Nasdaq uplisting", status:"speculative", color:"#9c27b0",
+    detail:"Move to a US senior exchange improves institutional access and liquidity.",
+    rerating:"Liquidity premium. US-listed peers tend to trade at higher multiples." },
   { date:"2028", event:"Prefeasibility Study (PFS)", status:"speculative", color:"#81c784",
-    detail:"PFS represents bankable-level study. Required for project financing.",
-    rerating:"Financing catalyst. De-risks project to development stage. Further multiple expansion." },
+    detail:"Higher-confidence study required for project financing.",
+    rerating:"De-risks the project toward development. Further multiple expansion." },
 ];
 
 const BASE = "https://www.powermetallic.com";
@@ -216,11 +255,11 @@ function npvColor(v) {
 export default function App() {
   const [tab, setTab]     = useState("mre");
   const [p, setP]         = useState(DEF_P);
-  const [selMt, setSelMt] = useState(12);
-  const [selCuEq, setSelCuEq] = useState(5.5);
+  const [selMt, setSelMt] = useState(+LION_MT.toFixed(2));
+  const [selCuEq, setSelCuEq] = useState(+LION_CUEQ.toFixed(2));
   const [navDiscount, setNavDiscount] = useState(50);
   const [discountRate, setDiscountRate] = useState(8);
-  const [mineLife, setMineLife] = useState(15);
+  const [mineLife, setMineLife] = useState(10);
   const [sharesInput, setSharesInput] = useState("306");
   const sharesM = Math.max(1, parseFloat(sharesInput.replace(/,/g,"")) || 306);
   const [fx, setFx] = useState(0.73);
@@ -232,7 +271,7 @@ export default function App() {
   const [newsFetching, setNewsFetching] = useState(false);
   const [scenarios, setScenarios] = useState([]);
   const [scenarioNameInput, setScenarioNameInput] = useState("");
-  const [includeNisk, setIncludeNisk] = useState(true);
+  const [includeNisk, setIncludeNisk] = useState(false); // Nisk uneconomic at report recoveries (44% Cu, 27% Pt)
 
   useEffect(()=>{
     // Fetch trading data — try query1 then query2, both proxies
@@ -281,13 +320,13 @@ export default function App() {
       .finally(()=>setNewsFetching(false));
   },[]);
 
-  const niskN       = useMemo(()=>calcNPV(niskRevT(p),55,5.43e6,250,discountRate/100,mineLife),[p,discountRate,mineLife]);
+  const niskN       = useMemo(()=>calcNPV(niskRevT(p),NISK_OPEX,NISK_MT*1e6,NISK_CAPEX,discountRate/100,mineLife),[p,discountRate,mineLife]);
   const activeNiskN = includeNisk ? niskN : 0;
   const matrix  = useMemo(()=>buildMatrix(p,activeNiskN,discountRate/100,mineLife),[p,activeNiskN,discountRate,mineLife]);
   const cuSens  = useMemo(()=>buildCuSens(p,activeNiskN,discountRate/100,mineLife,sharesM,fx),[p,activeNiskN,discountRate,mineLife,sharesM,fx]);
 
   const selRev  = useMemo(()=>lionRevT(selCuEq,p),[selCuEq,p]);
-  const selLNPV = useMemo(()=>calcNPV(selRev,28,selMt*1e6,400+(selMt-10)*20,discountRate/100,mineLife),[selRev,selMt,discountRate,mineLife]);
+  const selLNPV = useMemo(()=>calcNPV(selRev,LION_OPEX,selMt*1e6,lionCapex(selMt),discountRate/100,mineLife),[selRev,selMt,discountRate,mineLife]);
   const selTot  = selLNPV + activeNiskN;
   const selPerSh = selTot / sharesM / fx * (1 - navDiscount/100); // USD->CAD, risked
 
@@ -351,19 +390,19 @@ export default function App() {
   const beTargetNAV = bePrice * sharesM * fx / (1 - navDiscount/100);
   // implied Cu price
   const beCu = useMemo(()=>beSolve(beTargetNAV,
-    cu=>{ const pp={...p,cu}; return calcNPV(lionRevT(selCuEq,pp),28,selMt*1e6,400+(selMt-10)*20,discountRate/100,mineLife)+(includeNisk?calcNPV(niskRevT(pp),55,5.43e6,250,discountRate/100,mineLife):0); },
+    cu=>{ const pp={...p,cu}; return calcNPV(lionRevT(selCuEq,pp),LION_OPEX,selMt*1e6,lionCapex(selMt),discountRate/100,mineLife)+(includeNisk?calcNPV(niskRevT(pp),NISK_OPEX,NISK_MT*1e6,NISK_CAPEX,discountRate/100,mineLife):0); },
     0.5,30),
-  [beTargetNAV,p,selCuEq,selMt,discountRate,mineLife]);
+  [beTargetNAV,p,selCuEq,selMt,discountRate,mineLife,includeNisk]);
   // implied tonnage
   const beMt = useMemo(()=>beSolve(beTargetNAV,
-    mt=>calcNPV(lionRevT(selCuEq,p),28,mt*1e6,400+(mt-10)*20,discountRate/100,mineLife)+activeNiskN,
+    mt=>calcNPV(lionRevT(selCuEq,p),LION_OPEX,mt*1e6,lionCapex(mt),discountRate/100,mineLife)+activeNiskN,
     1,50),
-  [beTargetNAV,p,selCuEq,discountRate,mineLife,niskN]);
+  [beTargetNAV,p,selCuEq,discountRate,mineLife,activeNiskN]);
   // implied CuEq grade
   const beCuEq = useMemo(()=>beSolve(beTargetNAV,
-    cueq=>calcNPV(lionRevT(cueq,p),28,selMt*1e6,400+(selMt-10)*20,discountRate/100,mineLife)+niskN,
+    cueq=>calcNPV(lionRevT(cueq,p),LION_OPEX,selMt*1e6,lionCapex(selMt),discountRate/100,mineLife)+activeNiskN,
     0.1,20),
-  [beTargetNAV,p,selMt,discountRate,mineLife,niskN]);
+  [beTargetNAV,p,selMt,discountRate,mineLife,activeNiskN]);
 
   const makeTicks = (min, max, step, maxTicks=12) => {
     // find smallest tickStep that is a multiple of step and gives ≤ maxTicks labels
@@ -419,10 +458,10 @@ export default function App() {
               TSXV: PNPN · Power Metallic Mines · Lion Zone MRE Model
             </div>
             <h1 style={{margin:0,fontSize:20,fontWeight:800,letterSpacing:"-0.02em"}}>
-              Analyst Guidance: 10–14 Mt @ 4.25–7.0% CuEq
+              Maiden MRE: Lion {LION_MT.toFixed(2)} Mt @ {LION_CUEQ.toFixed(2)}% CuEq
             </h1>
             <div style={{color:C.sub,fontSize:12,marginTop:3}}>
-              Calibrated from 9,878 Lion Zone assay records · Inaugural MRE expected Q3 2026
+              SGS NI 43-101 (eff. Jun 19 2026, filed Oct 23 2026) · PEA due Q2 2027
             </div>
             <div style={{color:C.muted,fontSize:11,marginTop:4}}>
               Data last updated: <span style={{color:C.copper,fontWeight:600}}>{new Date().toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})}</span>
@@ -455,7 +494,7 @@ export default function App() {
             </a>
             <Tag c={C.copper}>Lion CuEq</Tag>
             {includeNisk && <Tag c={C.sky}>+Nisk NPV</Tag>}
-            <Tag c="#ff6f00">Analyst Range</Tag>
+            <Tag c="#ff6f00">MRE-based</Tag>
           </div>
         </div>
         <div className="pnpn-tabs" style={{display:"flex",gap:6,flexWrap:"wrap"}}>
@@ -475,37 +514,44 @@ export default function App() {
       {/* ══════ MRE RANGE TAB ══════ */}
       {tab==="mre" && (
         <div>
-          {/* Range callout */}
+          {/* MRE callout */}
           <Card style={{border:`1px solid #ff6f0088`,background:"#1a1000",marginBottom:16}}>
             <div style={{display:"flex",alignItems:"flex-start",gap:20,flexWrap:"wrap"}}>
-              <div style={{flex:"1 1 220px",minWidth:0}}>
-                <div style={{color:"#ff6f00",fontWeight:800,fontSize:15,marginBottom:6}}>Analyst MRE Guidance</div>
+              <div style={{flex:"1 1 260px",minWidth:0}}>
+                <div style={{color:"#ff6f00",fontWeight:800,fontSize:15,marginBottom:6}}>Maiden MRE — SGS NI 43-101 (eff. Jun 19 2026)</div>
                 <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(120px,1fr))",gap:12}}>
-                  <div><div style={{color:C.muted,fontSize:11}}>Tonnage range</div>
-                    <div style={{color:C.text,fontSize:22,fontWeight:800}}>10–14 Mt</div></div>
-                  <div><div style={{color:C.muted,fontSize:11}}>Grade range (CuEq)</div>
-                    <div style={{color:C.text,fontSize:22,fontWeight:800}}>4.25–7.0%</div></div>
+                  <div><div style={{color:C.muted,fontSize:11}}>Lion (Ind+Inf)</div>
+                    <div style={{color:C.text,fontSize:22,fontWeight:800}}>{LION_MT.toFixed(2)} Mt</div>
+                    <div style={{color:C.copper,fontSize:12,fontWeight:700}}>@ {LION_CUEQ.toFixed(2)}% CuEq</div></div>
+                  <div><div style={{color:C.muted,fontSize:11}}>Nisk Main (Ind+Inf)</div>
+                    <div style={{color:C.text,fontSize:22,fontWeight:800}}>{NISK_MT.toFixed(2)} Mt</div>
+                    <div style={{color:C.sky,fontSize:12,fontWeight:700}}>@ {wavg(MRE_NISK,"nieq").toFixed(2)}% NiEq</div></div>
+                  <div><div style={{color:C.muted,fontSize:11}}>Lion open-pit share</div>
+                    <div style={{color:C.text,fontSize:22,fontWeight:800}}>{(LION_OP_SHARE*100).toFixed(0)}%</div>
+                    <div style={{color:C.muted,fontSize:12}}>of tonnes</div></div>
                 </div>
-                <div style={{color:C.muted,fontSize:12,marginTop:8}}>
-                  Actual sig-sample avg from drill data: <span style={{color:C.copper,fontWeight:700}}>8.28% CuEq</span> — guidance represents diluted MRE grade incl. internal waste &amp; halo material.
+                <div style={{color:C.muted,fontSize:12,marginTop:8,lineHeight:1.6}}>
+                  Price deck: Cu ${DEF_P.cu} · Au ${DEF_P.au} · Pd ${DEF_P.pd} · Pt ${DEF_P.pt} · Ni ${DEF_P.ni}. Lion recoveries: 98.5% Cu, 92% Pd, 90% Pt, 84% Au. Pre-MRE analyst range was <span style={{color:C.copper}}>10–14 Mt @ 4.25–7.0%</span>.
                 </div>
               </div>
-              <div style={{flex:"1 1 220px",minWidth:0}}>
-                <div style={{color:C.sub,fontSize:11,fontWeight:700,marginBottom:6}}>ANALYST RANGE BOUNDS</div>
-                <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(110px,1fr))",gap:6}}>
-                  {[["Low End","10Mt @ 4.25%","~$1.5B pre-tax NPV"],["Base","12Mt @ 5.5%","~$2.5B pre-tax NPV"],["High End","14Mt @ 7.0%","~$4.0B pre-tax NPV"]].map(([l,v,n])=>(
-                    <div key={l} style={{background:C.card,borderRadius:6,padding:"8px 10px"}}>
-                      <div style={{color:C.muted,fontSize:10}}>{l}</div>
-                      <div style={{color:C.copper,fontWeight:700,fontSize:13}}>{v}</div>
-                      <div style={{color:C.sage,fontSize:11}}>{n} (Lion only)</div>
-                    </div>
-                  ))}
-                  <div style={{background:C.card,borderRadius:6,padding:"8px 10px"}}>
-                    <div style={{color:C.muted,fontSize:10}}>Drill data peak</div>
-                    <div style={{color:C.copper,fontWeight:700,fontSize:13}}>93.7% CuEq</div>
-                    <div style={{color:C.sub,fontSize:11}}>single sample</div>
-                  </div>
-                </div>
+              <div style={{flex:"1 1 260px",minWidth:0}}>
+                <div style={{color:C.sub,fontSize:11,fontWeight:700,marginBottom:6}}>LION DOMAINS</div>
+                <table style={{width:"100%",borderCollapse:"collapse",fontSize:11}}>
+                  <thead><tr>{["Domain","Class","Mt","Cu%","Pd g/t","Pt g/t","Au g/t","CuEq%"].map(h=>(
+                    <th key={h} style={{color:C.muted,textAlign:"left",padding:"3px 5px",fontWeight:600}}>{h}</th>))}</tr></thead>
+                  <tbody>{MRE_LION.map((r,i)=>(
+                    <tr key={i} style={{borderTop:`1px solid ${C.border}33`}}>
+                      <td style={{padding:"3px 5px",color:C.sub}}>{r.dom==="Open Pit"?"OP":"UG"}</td>
+                      <td style={{padding:"3px 5px",color:r.cls==="Indicated"?C.sage:C.gold}}>{r.cls.slice(0,3)}</td>
+                      <td style={{padding:"3px 5px",color:C.text}}>{r.t.toFixed(2)}</td>
+                      <td style={{padding:"3px 5px",color:C.copper}}>{r.cu.toFixed(2)}</td>
+                      <td style={{padding:"3px 5px",color:C.sage}}>{r.pd.toFixed(2)}</td>
+                      <td style={{padding:"3px 5px",color:C.sage}}>{r.pt.toFixed(2)}</td>
+                      <td style={{padding:"3px 5px",color:C.gold}}>{r.au.toFixed(2)}</td>
+                      <td style={{padding:"3px 5px",color:C.copper,fontWeight:700}}>{r.cueq.toFixed(2)}</td>
+                    </tr>))}</tbody>
+                </table>
+                <div style={{color:C.muted,fontSize:10,marginTop:6}}>Sliders start at the MRE. Move them right to model resource growth from Phase II drilling.</div>
               </div>
             </div>
           </Card>
@@ -519,11 +565,11 @@ export default function App() {
                   <span style={{color:C.sub,fontSize:12}}>Tonnage</span>
                   <span style={{color:C.copper,fontWeight:700}}>{selMt} Mt</span>
                 </div>
-                <input type="range" min={10} max={14} step={0.5} value={selMt}
+                <input type="range" min={4} max={12} step={0.25} value={selMt}
                   onChange={e=>setSelMt(+e.target.value)}
                   style={{width:"100%",accentColor:C.copper}}/>
                 <div style={{display:"flex",justifyContent:"space-between",marginTop:2}}>
-                  {[10,10.5,11,11.5,12,12.5,13,13.5,14].map(v=>(
+                  {[4,5,6,7,8,9,10,11,12].map(v=>(
                     <span key={v} style={{fontSize:9,color:v===selMt?C.copper:C.muted,fontWeight:v===selMt?700:400}}>{v}Mt</span>
                   ))}
                 </div>
@@ -533,11 +579,11 @@ export default function App() {
                   <span style={{color:C.sub,fontSize:12}}>CuEq Grade</span>
                   <span style={{color:C.copper,fontWeight:700}}>{selCuEq.toFixed(2)}%</span>
                 </div>
-                <input type="range" min={4.25} max={7.0} step={0.25} value={selCuEq}
+                <input type="range" min={3.0} max={5.0} step={0.01} value={selCuEq}
                   onChange={e=>setSelCuEq(+e.target.value)}
                   style={{width:"100%",accentColor:C.copper}}/>
                 <div style={{display:"flex",justifyContent:"space-between",marginTop:2}}>
-                  {[4.25,4.5,4.75,5.0,5.25,5.5,5.75,6.0,6.25,6.5,6.75,7.0].map(v=>(
+                  {[3.0,3.25,3.5,3.75,4.0,4.25,4.5,4.75,5.0].map(v=>(
                     <span key={v} style={{fontSize:9,color:v===selCuEq?C.copper:"#ff6f00",fontWeight:v===selCuEq?700:400}}>
                       {v.toFixed(2)}%
                     </span>
@@ -548,7 +594,7 @@ export default function App() {
               {/* Implied grades */}
               <div style={{background:C.surface,borderRadius:6,padding:12}}>
                 <div style={{color:C.muted,fontSize:11,marginBottom:8}}>
-                  Implied metal grades (from actual drill data ratios)
+                  Implied metal grades (MRE blended metal mix)
                 </div>
                 <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(90px,1fr))",gap:8}}>
                   {[["Cu",impl.cu,"%",C.copper],["Au",impl.au,"g/t",C.gold],
@@ -606,12 +652,12 @@ export default function App() {
               <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(130px,1fr))",gap:14,marginBottom:14}}>
                 <Kpi label={`Lion NPV — Pre-Tax (${discountRate}%)`} value={"$"+selLNPV.toFixed(0)} unit="M" color={C.copper} big/>
                 {includeNisk && <Kpi label={`Nisk NPV — Pre-Tax (${discountRate}%)`} value={(niskN>=0?"$":"−$")+Math.abs(niskN).toFixed(0)} unit="M" color={niskN>=0?C.sky:"#ef5350"} big
-                  sub={`Ni $${p.ni}/lb · Rev $${niskRevT(p).toFixed(0)}/t vs $55 opex`}/>}
+                  sub={`Ni $${p.ni}/lb · Rev $${niskRevT(p).toFixed(0)}/t vs $${NISK_OPEX} opex`}/>}
                 <Kpi label={includeNisk?"Combined NPV (Pre-Tax)":"Lion NPV (Pre-Tax)"} value={"$"+selTot.toFixed(0)} unit="M" color={C.sage}/>
                 <Kpi label={`NAV/share (${navDiscount}% risked)`} value={"C$"+selPerSh.toFixed(2)} color={C.gold}
                   sub={`${sharesM.toFixed(1)}M dil. shares · ${fx.toFixed(2)} FX`}/>
                 <Kpi label="Gross Rev/t (Lion)" value={"$"+selRev.toFixed(0)} unit="USD/t" color={C.copper}
-                  sub={"Net $"+(selRev-28).toFixed(0)+"/t after $28 opex"}/>
+                  sub={"Net $"+(selRev-LION_OPEX).toFixed(0)+"/t after $"+LION_OPEX+" blended OP/UG opex"}/>
               </div>
               <div style={{background:"#001a1a",border:`1px solid ${C.sky}44`,borderRadius:6,padding:12,marginBottom:12}}>
                 <div style={{display:"flex",justifyContent:"space-between",marginBottom:4}}>
@@ -805,16 +851,15 @@ export default function App() {
 
           {/* Visual: NAV/sh across full range */}
           <Card style={{marginBottom:14}}>
-            <Hdr>Unrisked Pre-Tax NAV/Share (C$) Across Analyst Guidance Range — at Cu ${p.cu}/lb, Pd ${p.pd}/oz</Hdr>
+            <Hdr>Unrisked Pre-Tax NAV/Share (C$) — MRE to Resource-Growth Cases — at Cu ${p.cu}/lb, Pd ${p.pd}/oz</Hdr>
             <ResponsiveContainer width="100%" height={240}>
               <LineChart margin={{top:10,right:30,left:10,bottom:5}}>
                 <CartesianGrid strokeDasharray="3 3" stroke={C.border}/>
-                <XAxis dataKey="cueq" type="number" domain={[4.0,7.2]} tickCount={8}
+                <XAxis dataKey="cueq" type="number" domain={[3.0,5.0]} tickCount={9}
                   tick={{fill:C.sub,fontSize:11}} label={{value:"CuEq %",fill:C.muted,fontSize:11,position:"insideBottom",offset:-5}}/>
                 <YAxis tick={{fill:C.sub,fontSize:11}} unit="$"
                   label={{value:"C$/sh",fill:C.muted,fontSize:11,angle:-90,position:"insideLeft"}}/>
-                <ReferenceLine x={4.25} stroke="#ff6f00" strokeDasharray="4 3" label={{value:"Low",fill:"#ff6f00",fontSize:9}}/>
-                <ReferenceLine x={7.0}  stroke="#ff6f00" strokeDasharray="4 3" label={{value:"High",fill:"#ff6f00",fontSize:9}}/>
+                <ReferenceLine x={LION_CUEQ} stroke="#ff6f00" strokeDasharray="4 3" label={{value:"MRE",fill:"#ff6f00",fontSize:9}}/>
                 <Tooltip content={({active,payload})=>{
                   if(!active||!payload?.length) return null;
                   const d=payload[0]?.payload;
@@ -827,10 +872,10 @@ export default function App() {
                 {MT_VALS.map((mt,mi)=>{
                   const clrs=["#e85d00","#f57c00","#ffa726","#66bb6a","#26a69a"];
                   const pts=[];
-                  for(let cueq=4.0;cueq<=7.2;cueq=+(cueq+0.25).toFixed(2)){
-                    const capex=400+(mt-10)*20;
+                  for(let cueq=3.0;cueq<=5.0;cueq=+(cueq+0.1).toFixed(2)){
+                    const capex=lionCapex(mt);
                     const lRev=lionRevT(cueq,p);
-                    const n=calcNPV(lRev,28,mt*1e6,capex)+niskN;
+                    const n=calcNPV(lRev,LION_OPEX,mt*1e6,capex,discountRate/100,mineLife)+activeNiskN;
                     pts.push({cueq,nav:+(n/sharesM/fx).toFixed(2),mt});
                   }
                   return <Line key={mt} data={pts} dataKey="nav" name={`${mt}Mt`}
@@ -842,7 +887,7 @@ export default function App() {
 
           {/* Grade context */}
           <Card>
-            <Hdr>Grade Context — Where Analyst Guidance Sits vs Actual Drill Data</Hdr>
+            <Hdr>Grade Context — Drill Sample Distribution vs MRE Grade</Hdr>
             <ResponsiveContainer width="100%" height={220}>
               <BarChart data={RAW.lion.hist} margin={{top:5,right:10,left:-10,bottom:40}}>
                 <CartesianGrid strokeDasharray="3 3" stroke={C.border}/>
@@ -850,19 +895,17 @@ export default function App() {
                 <YAxis tick={{fill:C.muted,fontSize:10}}/>
                 <Tooltip content={<TT fmt={v=>v+" samples"}/>}/>
                 <ReferenceLine x="3–5%" stroke="#ff6f00" strokeWidth={2} strokeDasharray="4 3"
-                  label={{value:"Analyst low",fill:"#ff6f00",fontSize:9,position:"top"}}/>
-                <ReferenceLine x="5–8%" stroke="#ff6f00" strokeWidth={2}
-                  label={{value:"Analyst mid",fill:"#ff6f00",fontSize:9,position:"top"}}/>
+                  label={{value:"Lion MRE ~3.9%",fill:"#ff6f00",fontSize:9,position:"top"}}/>
                 <Bar dataKey="count" name="Samples" radius={[3,3,0,0]}>
                   {RAW.lion.hist.map((e,i)=>{
-                    const inRange = ["3–5%","5–8%","8–12%"].includes(e.bin);
+                    const inRange = ["3–5%"].includes(e.bin);
                     return <Cell key={i} fill={inRange?"#ff6f00":C.border} opacity={inRange?0.9:0.5}/>;
                   })}
                 </Bar>
               </BarChart>
             </ResponsiveContainer>
             <div style={{color:C.muted,fontSize:12,marginTop:8}}>
-              Highlighted bins (3–12% CuEq) represent the analyst guidance grade range as a diluted average. The vast majority of samples are low-grade / waste; the MRE will model the high-grade core with appropriate dilution.
+              Highlighted bin holds the Lion MRE blended grade (~3.9% CuEq). Most individual samples are low-grade or waste; the MRE grade reflects the high-grade core diluted to mineable domains at 0.35% (OP) / 0.90% (UG) CuEq cut-offs.
             </div>
           </Card>
 
@@ -967,18 +1010,18 @@ export default function App() {
                 ))}
               </div>
               <div style={{color:C.muted,fontSize:11,marginTop:8}}>
-                Click any cell to load that scenario in the MRE Range tab. {includeNisk?`All values include Nisk add-on NPV ($${niskN.toFixed(0)}M at current prices). `:"Lion-only (Nisk excluded). "}Capex: $400M base +$20M/Mt over 10Mt. OPEX: $28/t Lion{includeNisk?", $55/t Nisk":""}.
+                Click any cell to load that scenario in the MRE Range tab. {includeNisk?`All values include Nisk add-on NPV ($${niskN.toFixed(0)}M at current prices). `:"Lion-only (Nisk excluded). "}Capex: ${LION_CAPEX_BASE}M at MRE tonnes +${LION_CAPEX_PER_MT}M/Mt (assumption, pending PEA). OPEX: ${LION_OPEX}/t Lion blended OP/UG{includeNisk?`, ${NISK_OPEX}/t Nisk`:""}.
               </div>
             </Card>
           </div>
 
-          {/* Waterfall: metal contribution at 12Mt/5.5% */}
+          {/* Waterfall: metal contribution at selected grade */}
           <Card>
-            <Hdr>Revenue per Tonne by Metal — 12Mt @ 5.5% CuEq at Current Prices</Hdr>
+            <Hdr>Revenue per Tonne by Metal — {selCuEq.toFixed(2)}% CuEq at Current Prices</Hdr>
             <ResponsiveContainer width="100%" height={200}>
               <BarChart layout="vertical" margin={{top:5,right:60,left:50,bottom:5}}
                 data={(() => {
-                  const cueq=5.5;
+                  const cueq=selCuEq;
                   return [
                     {m:"Cu",  v:+(cueq*GRADE_RATIO.cu/100*LB*p.cu*REC_LION.cu*PAY.cu).toFixed(0)},
                     {m:"Pd",  v:+(cueq*GRADE_RATIO.pd/OZ*p.pd*REC_LION.pd*PAY.pd).toFixed(0)},
@@ -1008,15 +1051,14 @@ export default function App() {
           <Card style={{marginBottom:14,background:"#001220",border:`1px solid ${C.sky}44`}}>
             <div style={{color:C.sky,fontWeight:700,fontSize:13,marginBottom:6}}>Why Copper Price Matters So Much</div>
             <div style={{color:C.sub,fontSize:13,lineHeight:1.65}}>
-              At 12Mt / 5.5% CuEq, every <strong style={{color:C.copper}}>$0.50/lb increase in copper</strong> adds ~$275M to NPV and roughly <strong style={{color:C.gold}}>C$1.67/share</strong> to NAV.
-              Current spot Cu (~$4.50/lb) is the model default. PNPN's Pd-heavy metallurgy (38% of CuEq revenue from Pd at $1,000/oz) provides material diversification vs pure Cu plays.
-              Spot Cu as of mid-2026 has traded as high as <strong style={{color:C.copper}}>$6.56/lb</strong> — shown on the chart.
+              Run at MRE tonnes and grade ({LION_MT.toFixed(2)} Mt @ {LION_CUEQ.toFixed(2)}% CuEq). Copper is ~half of Lion revenue per tonne, with Pd, Au and Pt making up most of the rest, so PGM prices matter almost as much.
+              The model default is the MRE price deck (Cu $4.80/lb). Spot Cu traded as high as <strong style={{color:C.copper}}>$6.56/lb</strong> in mid-2026, shown on the chart.
             </div>
           </Card>
 
           <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))",gap:14,marginBottom:14}}>
             <Card>
-              <Hdr>Combined NPV (Pre-Tax) vs. Copper Price — 12Mt @ 5.5% CuEq</Hdr>
+              <Hdr>Pre-Tax NPV vs. Copper Price — MRE tonnes &amp; grade</Hdr>
               <ResponsiveContainer width="100%" height={260}>
                 <LineChart data={cuSens} margin={{top:10,right:20,left:10,bottom:20}}>
                   <CartesianGrid strokeDasharray="3 3" stroke={C.border}/>
@@ -1063,7 +1105,7 @@ export default function App() {
 
           {/* Sensitivity table */}
           <Card>
-            <Hdr>Sensitivity Table — 12Mt @ 5.5% CuEq · Combined Lion + Nisk</Hdr>
+            <Hdr>Sensitivity Table — MRE tonnes &amp; grade · {includeNisk?"Lion + Nisk":"Lion only"}</Hdr>
             <div style={{overflowX:"auto"}}>
               <table style={{width:"100%",borderCollapse:"collapse"}}>
                 <thead>
@@ -1075,8 +1117,8 @@ export default function App() {
                 </thead>
                 <tbody>
                   {cuSens.map((d,i)=>{
-                    const lRev = lionRevT(5.5,{...p,cu:parseFloat(d.cu.replace("$",""))});
-                    const isDefault = d.cu==="$4.50";
+                    const lRev = lionRevT(LION_CUEQ,{...p,cu:parseFloat(d.cu.replace("$",""))});
+                    const isDefault = d.cu==="$4.80";
                     return (
                       <tr key={d.cu} style={{background:isDefault?"#1a0e0088":i%2===0?"transparent":C.surface+"55",
                         borderBottom:`1px solid ${C.border}22`}}>
@@ -1093,7 +1135,7 @@ export default function App() {
               </table>
             </div>
             <div style={{color:C.muted,fontSize:11,marginTop:8}}>
-              ~{sharesM.toFixed(1)}M diluted shares · USD/CAD {fx.toFixed(2)} · {discountRate}% discount · {mineLife}yr life · $28/t opex (Lion open pit) · $55/t (Nisk UG) · CAPEX $650M combined
+              ~{sharesM.toFixed(1)}M diluted shares · USD/CAD {fx.toFixed(2)} · {discountRate}% discount · {mineLife}yr life · {LION_MT.toFixed(2)} Mt @ {LION_CUEQ.toFixed(2)}% CuEq · ${LION_OPEX}/t opex · CAPEX ${lionCapex(LION_MT).toFixed(0)}M Lion{includeNisk?` + ${NISK_CAPEX}M Nisk`:""}
             </div>
           </Card>
         </div>
@@ -1107,8 +1149,8 @@ export default function App() {
             <Card><Kpi label="Sig Samples ≥1%" value={533} color={C.copper} sub="of 9,878 total"/></Card>
             <Card><Kpi label="Avg CuEq (sig)" value="8.28" unit="%" color={C.copper}/></Card>
             <Card><Kpi label="Best Hole Avg" value="21.6" unit="% CuEq" color={C.copper} sub="PML-25-012A · 6.8m"/></Card>
-            <Card><Kpi label="Analyst Low" value="4.25" unit="% CuEq" color="#ff6f00" sub="10Mt scenario"/></Card>
-            <Card><Kpi label="Analyst High" value="7.0" unit="% CuEq" color="#ff6f00" sub="14Mt scenario"/></Card>
+            <Card><Kpi label="Lion MRE Grade" value={LION_CUEQ.toFixed(2)} unit="% CuEq" color="#ff6f00" sub="Ind+Inf blended"/></Card>
+            <Card><Kpi label="Lion MRE Tonnes" value={LION_MT.toFixed(2)} unit="Mt" color="#ff6f00" sub="Ind+Inf"/></Card>
           </div>
 
           <Card style={{marginBottom:14}}>
@@ -1120,8 +1162,7 @@ export default function App() {
                   tick={{fill:C.sub,fontSize:11}} label={{value:"Significant Length (m)",fill:C.muted,fontSize:11,position:"insideBottom",offset:-12}}/>
                 <YAxis dataKey="grade" name="CuEq %" type="number"
                   tick={{fill:C.sub,fontSize:11}} label={{value:"Avg CuEq %",fill:C.muted,fontSize:11,angle:-90,position:"insideLeft"}}/>
-                <ReferenceLine y={7.0}  stroke="#ff6f00" strokeDasharray="4 3" label={{value:"Analyst high 7%",fill:"#ff6f00",fontSize:9}}/>
-                <ReferenceLine y={4.25} stroke="#ff6f00" strokeDasharray="4 3" strokeOpacity={0.6} label={{value:"Analyst low 4.25%",fill:"#ff6f00",fontSize:9}}/>
+                <ReferenceLine y={LION_CUEQ} stroke="#ff6f00" strokeDasharray="4 3" label={{value:"MRE grade",fill:"#ff6f00",fontSize:9}}/>
                 <Tooltip content={({active,payload})=>{
                   if(!active||!payload?.length) return null;
                   const d=payload[0].payload;
@@ -1192,10 +1233,10 @@ export default function App() {
           {/* Recoveries */}
           <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))",gap:14,marginBottom:14}}>
             <Card>
-              <Hdr>Lion Zone Recoveries — SGS Locked Cycle Test (Jan 2026)</Hdr>
+              <Hdr>Lion Zone Recoveries — Used in MRE (avg SGS LCT-01 / LCT-03)</Hdr>
               <div style={{background:"#001a0a",border:`1px solid ${C.sage}44`,borderRadius:6,padding:10,marginBottom:12,fontSize:12,color:C.sub,lineHeight:1.6}}>
-                Blended composite (50/50 HG/LG), 103+99 samples from 25 drill holes.
-                Concentrate grade: 25.8% Cu · 41.4 g/t Pd · 23.4 g/t Pt · 4.83 g/t Au · 159 g/t Ag · 1.2% Ni
+                LCT-01 (MG): 25.8% Cu conc at 99.1% Cu rec. LCT-03 (lowest-grade composite, modified cleaners): 25.4% Cu conc at 98.3% Cu rec. No deleterious elements identified.
+                Feed grades shown are MRE blended Lion grades.
               </div>
               <table style={{width:"100%",borderCollapse:"collapse"}}>
                 <thead>
@@ -1207,13 +1248,13 @@ export default function App() {
                 </thead>
                 <tbody>
                   {[
-                    ["Cu","3.42%",  REC_LION.cu*100, C.copper],
-                    ["Pd","5.37 g/t", REC_LION.pd*100, C.sage],
-                    ["Pt","2.90 g/t", REC_LION.pt*100, C.sage],
-                    ["Au","0.70 g/t", REC_LION.au*100, C.gold],
-                    ["Ag","24.9 g/t", REC_LION.ag*100, C.sub],
-                    ["Ni","0.20%",  REC_LION.ni*100, C.sky],
-                    ["Co","—",      REC_LION.co*100, C.muted],
+                    ["Cu",LION_G.cu.toFixed(2)+"%",  REC_LION.cu*100, C.copper],
+                    ["Pd",LION_G.pd.toFixed(2)+" g/t", REC_LION.pd*100, C.sage],
+                    ["Pt",LION_G.pt.toFixed(2)+" g/t", REC_LION.pt*100, C.sage],
+                    ["Au",LION_G.au.toFixed(2)+" g/t", REC_LION.au*100, C.gold],
+                    ["Ag",LION_G.ag.toFixed(1)+" g/t", REC_LION.ag*100, C.sub],
+                    ["Ni",LION_G.ni.toFixed(2)+"%",  REC_LION.ni*100, C.sky],
+                    ["Co","0.005%",      REC_LION.co*100, C.muted],
                   ].map(([m,feed,rec,c],i)=>(
                     <tr key={m} style={{background:i%2===1?C.surface+"55":"transparent",borderBottom:`1px solid ${C.border}18`}}>
                       <td style={{padding:"6px 10px",color:c,fontWeight:700}}>{m}</td>
@@ -1229,9 +1270,9 @@ export default function App() {
             </Card>
 
             <Card>
-              <Hdr>Nisk Recoveries — Generic Estimates (No Testwork Yet)</Hdr>
+              <Hdr>Nisk Main Recoveries — As Used in MRE</Hdr>
               <div style={{background:"#1a1000",border:`1px solid ${C.gold}44`,borderRadius:6,padding:10,marginBottom:12,fontSize:12,color:C.sub,lineHeight:1.6}}>
-                No metallurgical testwork completed on Nisk to date. Conservative peer-comparable estimates used pending a future met study.
+                Recoveries from the Oct 2026 technical report. Cu (44%) and Pt (27%) are weak, and Au/Ag are not credited. At these recoveries Nisk Main is marginal to negative, so the model defaults to Lion only.
               </div>
               <table style={{width:"100%",borderCollapse:"collapse"}}>
                 <thead>
@@ -1289,14 +1330,14 @@ export default function App() {
           <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))",gap:14,marginBottom:14}}>
             <Card>
               <Hdr>Lion Zone — Mining Cost Assumptions</Hdr>
-              <div style={{color:C.muted,fontSize:12,marginBottom:12}}>Open pit. Analyst estimates — no PEA published.</div>
+              <div style={{color:C.muted,fontSize:12,marginBottom:12}}>~{(LION_OP_SHARE*100).toFixed(0)}% open pit / {(100-LION_OP_SHARE*100).toFixed(0)}% underground by tonnes. Unit costs from MRE cut-off inputs; strip ratio and capex are model assumptions until the PEA.</div>
               <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:10}}>
                 {[
-                  ["OPEX","$28/t","milled"],
-                  ["CAPEX (base)","$400M","at 10 Mt"],
-                  ["CAPEX scaling","+$20M/Mt","over 10 Mt"],
-                  ["CAPEX (12 Mt)","$440M","illustrative"],
-                  ["CAPEX (14 Mt)","$480M","illustrative"],
+                  ["OPEX (blended)",`$${LION_OPEX}/t`,"milled"],
+                  ["OP cost",`$${OP_COST_T.toFixed(0)}/t`,`$2.80/t moved × ${STRIP_RATIO+1} (strip ${STRIP_RATIO}:1) + $30 proc + $4 G&A`],
+                  ["UG cost",`$${UG_COST_T.toFixed(1)}/t`,"$70 mining + $30 proc + $8.50 G&A"],
+                  ["CAPEX (base)",`$${LION_CAPEX_BASE}M`,`at ${LION_MT.toFixed(2)} Mt (assumption)`],
+                  ["CAPEX scaling",`+$${LION_CAPEX_PER_MT}M/Mt`,"above MRE tonnes"],
                   ["Mine life",`${mineLife} years`,"slider above"],
                 ].map(([l,v,sub])=>(
                   <div key={l} style={{background:C.surface,borderRadius:6,padding:"10px 12px"}}>
@@ -1310,15 +1351,15 @@ export default function App() {
 
             <Card>
               <Hdr>Nisk — Mining Cost Assumptions</Hdr>
-              <div style={{color:C.muted,fontSize:12,marginBottom:12}}>Underground. Analyst estimates — no PEA published.</div>
+              <div style={{color:C.muted,fontSize:12,marginBottom:12}}>~{(100-NISK_OP_SHARE*100).toFixed(0)}% underground by tonnes. Shares the Lion mill; incremental capex only.</div>
               <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:10}}>
                 {[
-                  ["OPEX","$55/t","milled (UG premium)"],
-                  ["CAPEX","$250M","fixed"],
-                  ["Tonnes","5.43 Mt","resource estimate"],
+                  ["OPEX (blended)",`$${NISK_OPEX}/t`,"milled"],
+                  ["CAPEX",`$${NISK_CAPEX}M`,"incremental (assumption)"],
+                  ["Tonnes",`${NISK_MT.toFixed(2)} Mt`,"MRE Ind+Inf"],
                   ["Mine life",`${mineLife} years`,"slider above"],
-                  ["Ni grade","0.764%","avg significant"],
-                  ["Cu grade","0.394%","avg significant"],
+                  ["Ni grade",NISK_G.ni.toFixed(2)+"%","MRE blended"],
+                  ["Cu grade",NISK_G.cu.toFixed(2)+"%","MRE blended"],
                 ].map(([l,v,sub])=>(
                   <div key={l} style={{background:C.surface,borderRadius:6,padding:"10px 12px"}}>
                     <div style={{color:C.muted,fontSize:10,marginBottom:3}}>{l}</div>
@@ -1339,10 +1380,10 @@ export default function App() {
                 ["USD/CAD FX",fx.toFixed(2),"for NAV/share (slider)"],
                 ["Discount Rate","8% default","adjustable 6–15%"],
                 ["NAV Discount","50% default","adjustable 10–90%"],
-                ["Lion Opex basis","$/t milled","open pit"],
+                ["Lion Opex basis","$/t milled","blended OP/UG"],
                 ["Nisk Opex basis","$/t milled","underground"],
-                ["Grade ratios","actual drill data","9,878 assay records"],
-                ["Met study","SGS LCT Jan 2026","Lion only"],
+                ["Grade basis","Maiden MRE","SGS, eff. Jun 19 2026"],
+                ["Price deck","MRE (SGS)","Cu $4.80 · Au $3,600"],
               ].map(([l,v,sub])=>(
                 <div key={l} style={{background:C.surface,borderRadius:6,padding:"10px 12px"}}>
                   <div style={{color:C.muted,fontSize:10,marginBottom:3}}>{l}</div>
@@ -1383,9 +1424,9 @@ export default function App() {
                     <div style={{minWidth:80}}>
                       <div style={{color:cat.color,fontWeight:800,fontSize:13}}>{cat.date}</div>
                       <span style={{
-                        background:cat.status==="upcoming"?"#ff6f0022":"#9c27b022",
-                        color:cat.status==="upcoming"?"#ff6f00":"#9c27b0",
-                        border:`1px solid ${cat.status==="upcoming"?"#ff6f0044":"#9c27b044"}`,
+                        background:cat.status==="upcoming"?"#ff6f0022":cat.status==="complete"?"#607d8b22":"#9c27b022",
+                        color:cat.status==="upcoming"?"#ff6f00":cat.status==="complete"?"#90a4ae":"#9c27b0",
+                        border:`1px solid ${cat.status==="upcoming"?"#ff6f0044":cat.status==="complete"?"#607d8b44":"#9c27b044"}`,
                         borderRadius:4,padding:"1px 7px",fontSize:10,fontWeight:700,
                         letterSpacing:"0.06em",textTransform:"uppercase",display:"inline-block",marginTop:4
                       }}>{cat.status}</span>
@@ -1463,17 +1504,17 @@ export default function App() {
 
       {/* ══════ CAPEX/OPEX SENSITIVITY TAB ══════ */}
       {tab==="capexsens" && (()=>{
-        const capexVals = [300,400,500,600,700];
-        const opexVals  = [20,25,28,32,38,45];
+        const capexVals = [200,250,300,400,500];
+        const opexVals  = [60,70,LION_OPEX,90,100,110];
         return (
           <div>
             <Card style={{marginBottom:14,background:"#0d1117",border:`1px solid ${C.border}`}}>
               <div style={{color:C.sub,fontSize:12,lineHeight:1.6}}>
-                <strong style={{color:C.text}}>12Mt @ 5.5% CuEq · Current Metal Prices · Fixed scenario</strong> — CAPEX axis (columns), OPEX axis (rows). Shows combined pre-tax NPV ($M) and NAV/share (C$). Gold border = base case (CAPEX $400M, OPEX $28/t).
+                <strong style={{color:C.text}}>{selMt} Mt @ {selCuEq.toFixed(2)}% CuEq · Current Metal Prices · Selected scenario</strong> — CAPEX axis (columns), OPEX axis (rows). Shows combined pre-tax NPV ($M) and NAV/share (C$). Gold border = base case (CAPEX ${LION_CAPEX_BASE}M, OPEX ${LION_OPEX}/t).
               </div>
             </Card>
             <Card>
-              <Hdr>CAPEX/OPEX Sensitivity Matrix — 12Mt @ 5.5% CuEq · {discountRate}% Discount · {mineLife}yr Life</Hdr>
+              <Hdr>CAPEX/OPEX Sensitivity Matrix — {selMt} Mt @ {selCuEq.toFixed(2)}% CuEq · {discountRate}% Discount · {mineLife}yr Life</Hdr>
               <div style={{overflowX:"auto"}}>
                 <table style={{width:"100%",borderCollapse:"separate",borderSpacing:3}}>
                   <thead>
@@ -1489,9 +1530,9 @@ export default function App() {
                       <tr key={opex}>
                         <td style={{color:C.copper,fontWeight:700,fontSize:13,padding:"6px 10px"}}>${opex}/t</td>
                         {capexVals.map(capex=>{
-                          const npv = calcNPV(lionRevT(5.5,p),opex,12e6,capex,discountRate/100,mineLife)+niskN;
+                          const npv = calcNPV(lionRevT(selCuEq,p),opex,selMt*1e6,capex,discountRate/100,mineLife)+activeNiskN;
                           const navSh = +(npv/sharesM/fx*(1-navDiscount/100)).toFixed(2);
-                          const isBase = capex===400 && opex===28;
+                          const isBase = capex===LION_CAPEX_BASE && opex===LION_OPEX;
                           return (
                             <td key={capex} style={{
                               background:npvColor(npv),
