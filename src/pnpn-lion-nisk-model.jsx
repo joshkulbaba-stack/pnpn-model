@@ -751,8 +751,8 @@ export default function App() {
                 <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(130px,1fr))",gap:8,marginBottom:12}}>
                   {[
                     ["Lion (after-tax)", "$"+(selLNPV*(1-TAX_RATE)).toFixed(0)+"M", C.copper],
-                    ["Nisk (after-tax)", (niskN*(1-TAX_RATE)>=0?"$":"−$")+Math.abs(niskN*(1-TAX_RATE)).toFixed(0)+"M", niskN>=0?C.sky:"#ef5350"],
-                    ["Combined (after-tax)", "$"+(selTot*(1-TAX_RATE)).toFixed(0)+"M", C.sage],
+                    ...(includeNisk ? [["Nisk (after-tax)", (niskN*(1-TAX_RATE)>=0?"$":"−$")+Math.abs(niskN*(1-TAX_RATE)).toFixed(0)+"M", niskN>=0?C.sky:"#ef5350"]] : []),
+                    [includeNisk ? "Combined (after-tax)" : "Lion total (after-tax)", "$"+(selTot*(1-TAX_RATE)).toFixed(0)+"M", C.sage],
                     ["NAV/share (after-tax)", "C$"+(selTot*(1-TAX_RATE)/sharesM/fx*(1-navDiscount/100)).toFixed(2), C.gold],
                   ].map(([l,v,c])=>(
                     <div key={l} style={{background:"#1a0000",borderRadius:6,padding:"8px 10px"}}>
